@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b18">
+<title>NOVA STRIKE — Future Combat</title>
+<link rel="stylesheet" href="shooter.css">
+</head>
+<body>
+<header class="bar"><a href="index.html" class="logo">✦ NOVA <span>STRIKE</span></a><div class="mode">TRAINING ARENA <i></i></div><a href="index.html" class="back">← 返回 NOVA REALM</a></header>
+<main>
+<div class="intro"><div class="eyebrow">FUTURE COMBAT PROTOCOL / 001</div><h1>改變戰場。<em>定義勝利。</em></h1><p>在新星競技場展開訓練。瞄準能量機器人、活用技能，挑戰你的最高紀錄。</p></div>
+<section class="arena">
+ <div class="arena-head"><span><i></i> NOVA / TRAINING ARENA</span><span id="round">WAVE 01</span><span id="status">等待部署</span></div>
+ <div id="viewport">
+  <div id="startOverlay"><div class="target-icon">⌖</div><h2>準備進入戰場？</h2><p>單人訓練模式 · 對抗 AI 能量機器人</p><button id="start">啟動戰場　→</button><small>建議使用電腦與滑鼠遊玩</small></div>
+  <div class="reticle"><b></b><i></i></div>
+  <div class="hitmarker">✕</div>
+  <div class="feed" id="feed">NOVA SYSTEM // READY</div>
+  <div class="hud-left"><div class="hud-label">ARMOR / 裝甲</div><strong id="armor">100</strong><div class="meter"><i id="armorBar"></i></div><div class="hud-label">ENERGY / 能量</div><strong id="energy">100</strong><div class="meter cyan"><i id="energyBar"></i></div></div>
+  <div class="hud-right"><div class="weapon">N-01 <span>脈衝步槍</span></div><strong><b id="ammo">30</b><small> / 90</small></strong><div class="reload" id="reloadText"></div></div>
+  <div class="skills"><div><b>SHIFT</b><span>閃避衝刺</span></div><div><b>Q</b><span>能量護盾</span></div><div><b>R</b><span>重新裝填</span></div></div>
+  <div class="crosshair-tip">WASD 移動　·　滑鼠瞄準　·　左鍵射擊</div>
+ </div>
+ <div class="arena-foot"><span>擊倒數：<b id="kills">0</b></span><span>命中率：<b id="accuracy">—</b></span><span>最高紀錄：<b id="best">0</b></span><button id="restart">重新開始</button></div>
+</section>
+<div class="guide"><div><b>01 / 移動與瞄準</b><p>WASD 移動，滑鼠控制視角，左鍵發射脈衝。</p></div><div><b>02 / 活用技能</b><p>SHIFT 快速閃避，Q 啟動短暫護盾，R 裝填彈藥。</p></div><div><b>03 / 挑戰波次</b><p>清除場上的機器人，迎接下一波更強的敵人。</p></div></div>
+<p class="notice">目前為可遊玩的單人原型；線上多人配對、帳號、反作弊與全球排行榜仍需後端服務。</p>
+</main><script type="module" src="shooter.js"></script></body></html>

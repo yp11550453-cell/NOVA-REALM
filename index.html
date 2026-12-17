@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b18">
+<title>NOVA REALM — Create Beyond Reality</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="loader"></div><b>NOVA REALM</b><span>正在建構你的宇宙…</span></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">✦</span><span>NOVA<span class="brand-light"> REALM</span><small>CREATE BEYOND REALITY</small></span></a>
+  <nav><a class="active" href="#world">探索</a><a href="#create">創造</a><a href="#about">關於</a></nav>
+  <div class="top-actions"><span class="online"><i></i> WORLD ONLINE</span><button id="profileBtn" class="profile">訪客 <b>⌄</b></button></div>
+</header>
+<main>
+<section class="hero" id="world">
+  <div class="hero-copy">
+    <div class="eyebrow"><span></span> YOUR UNIVERSE STARTS HERE</div>
+    <h1>進入下一個<br><em>可能的世界。</em></h1>
+    <p>探索、建造、創造屬於你的宇宙。這裡沒有邊界，只有下一個想像。</p>
+    <div class="hero-buttons"><button class="primary" id="enterBtn">進入 3D 世界 <span>↗</span></button><a class="secondary" href="shooter.html">進入 NOVA STRIKE 槍戰　↗</a></div>
+    <div class="stats"><div><b>∞</b><span>想像力</span></div><div><b>01</b><span>你的第一個世界</span></div><div><b>24/7</b><span>隨時創作</span></div></div>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="planet"><div class="planet-glow"></div><div class="planet-ring"></div></div><div class="float-card card-a">✦ <span>WORLD<br><b>GENESIS</b></span></div><div class="float-card card-b"><i></i> BUILD MODE <b>●</b></div><div class="cross c1">＋</div><div class="cross c2">✧</div></div>
+</section>
+<section class="world-section" id="create">
+  <div class="section-heading"><div><div class="eyebrow">LIVE PLAYGROUND</div><h2>你的第一個宇宙</h2><p>直接在瀏覽器裡探索 3D 場景，試著移動、跳躍和建造。</p></div><div class="world-tag"><i></i> INTERACTIVE DEMO</div></div>
+  <div class="game-shell">
+    <div class="game-top"><span><b class="dot"></b> NOVA / STARTER ISLAND</span><span id="modeLabel">探索模式</span><button id="fullscreenBtn">⛶ 全螢幕</button></div>
+    <div id="game"><div id="gameHint"><b>準備好探索了嗎？</b><span>點擊「開始遊玩」啟動你的 3D 世界</span><button id="startGame">開始遊玩　→</button></div><div class="crosshair">＋</div><div class="hud"><span>W A S D 移動</span><span>SPACE 跳躍</span><span>滑鼠環視</span></div></div>
+    <div class="game-controls"><div><b>操作方式</b><span>WASD 移動 · 空白鍵跳躍 · 滑鼠控制視角</span></div><div class="toolset"><button id="buildBtn">▦ 建造模式</button><button id="addBlock">＋ 放置方塊</button><button id="removeBlock">－ 移除方塊</button></div></div>
+  </div>
+</section>
+<section class="features" id="about">
+  <div class="section-heading"><div><div class="eyebrow">NEW GAME MODE</div><h2>NOVA STRIKE 槍戰競技場</h2><p>進入單人訓練場，體驗未來武器、能量護盾與高速移動。</p></div><a class="primary" href="shooter.html">立即進入槍戰 ↗</a></div>
+  <div class="section-heading"><div><div class="eyebrow">BUILT FOR CREATORS</div><h2>不只是一個遊戲。</h2></div></div>
+  <div class="feature-grid">
+    <article><div class="feature-icon">◇</div><h3>自由探索</h3><p>走進立體世界，從不同角度發現每個角落。</p><span>01 / EXPLORE</span></article>
+    <article><div class="feature-icon">▧</div><h3>創造世界</h3><p>放置方塊、改造地形，讓想像成為看得見的作品。</p><span>02 / BUILD</span></article>
+    <article><div class="feature-icon">◎</div><h3>連結玩家</h3><p>為多人世界、好友系統和創作者社群預留擴充空間。</p><span>03 / CONNECT</span></article>
+  </div>
+</section>
+<footer><a class="brand" href="#"><span class="brand-mark">✦</span><span>NOVA<span class="brand-light"> REALM</span></span></a><span>© 2026 NOVA REALM. YOUR WORLD, YOUR RULES.</span><span>EARLY PROTOTYPE</span></footer>
+</main>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body></html>
